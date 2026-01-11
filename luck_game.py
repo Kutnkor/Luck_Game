@@ -1,103 +1,84 @@
 import random
 
-bakiye=int(input("Lütfen bakiyenizi giriniz"))
+balance = int(input("Please enter your balance: "))
 
-gelebilecekler1=("7","8","9","1","2","3","4","5","6")
-gelebilecekler2=("7","8","9","1","2","3","4","5","6")
-gelebilecekler3=("7","8","9","1","2","3","4","5","6")
+possible1 = ("7", "8", "9", "1", "2", "3", "4", "5", "6")
+possible2 = ("7", "8", "9", "1", "2", "3", "4", "5", "6")
+possible3 = ("7", "8", "9", "1", "2", "3", "4", "5", "6")
 
-kazanilan=0
-
-kaybedilen=0
+wins = 0
+losses = 0
 
 while True:
 
-    a=random.choice(gelebilecekler1)
-    b=random.choice(gelebilecekler2)
-    c=random.choice(gelebilecekler3)
+    a = random.choice(possible1)
+    b = random.choice(possible2)
+    c = random.choice(possible3)
 
-    d=int(input("Oynayacağınız miktarı giriniz"))
+    bet = int(input("Enter the amount you want to bet: "))
 
-    bakiye=bakiye-d
+    balance = balance - bet
 
     if a == "7" and b == "7" and c == "7":
-        print(f"Bilgisayarın seçimi {a}-{b}-{c}dir sonuç: kazandın")
-        kazanilan +=1
-        kaybedilen +=0
-        print(f"{kazanilan} tur kazandın {kaybedilen} tur kaybettin.{bakiye} TL kaldı")
-        bakiye=4*d + bakiye
-
+        print(f"Computer rolled {a}-{b}-{c}, result: you won")
+        wins += 1
+        print(f"{wins} rounds won, {losses} rounds lost. {balance} TL remaining")
+        balance = 4 * bet + balance
 
     elif a == "6" and b == "6" and c == "6":
-        print(f"Bilgisayarın seçimi {a}-{b}-{c}dır sonuç: kazandın")
-        kazanilan +=1
-        kaybedilen +=0
-        print(f"{kazanilan} tur kazandın {kaybedilen} tur kaybettin.{bakiye} TL kaldı")
-        bakiye=4*d + bakiye
-
+        print(f"Computer rolled {a}-{b}-{c}, result: you won")
+        wins += 1
+        print(f"{wins} rounds won, {losses} rounds lost. {balance} TL remaining")
+        balance = 4 * bet + balance
 
     elif a == "5" and b == "5" and c == "5":
-        print(f"Bilgisayarın seçimi {a}-{b}-{c}dir sonuç: kazandın")
-        kazanilan +=1
-        kaybedilen +=0
-        print(f"{kazanilan} tur kazandın {kaybedilen} tur kaybettin.{bakiye} TL kaldı")
-        bakiye=4*d + bakiye
-
+        print(f"Computer rolled {a}-{b}-{c}, result: you won")
+        wins += 1
+        print(f"{wins} rounds won, {losses} rounds lost. {balance} TL remaining")
+        balance = 4 * bet + balance
 
     elif a == "4" and b == "4" and c == "4":
-        print(f"Bilgisayarın seçimi {a}-{b}-{c}dır sonuç: kazandın")
-        kazanilan +=1
-        kaybedilen +=0
-        print(f"{kazanilan} tur kazandın {kaybedilen} tur kaybettin.{bakiye} TL kaldı")
-        bakiye=4*d + bakiye
-
+        print(f"Computer rolled {a}-{b}-{c}, result: you won")
+        wins += 1
+        print(f"{wins} rounds won, {losses} rounds lost. {balance} TL remaining")
+        balance = 4 * bet + balance
 
     elif a == "3" and b == "3" and c == "3":
-        print(f"Bilgisayarın seçimi {a}-{b}-{c}tür sonuç: kazandın")
-        kazanilan +=1
-        kaybedilen +=0
-        print(f"{kazanilan} tur kazandın {kaybedilen} tur kaybettin.{bakiye} TL kaldı")
-        bakiye=4*d + bakiye
-
+        print(f"Computer rolled {a}-{b}-{c}, result: you won")
+        wins += 1
+        print(f"{wins} rounds won, {losses} rounds lost. {balance} TL remaining")
+        balance = 4 * bet + balance
 
     elif a == "2" and b == "2" and c == "2":
-        print(f"Bilgisayarın seçimi {a}-{b}-{c}dir sonuç: kazandın")
-        kazanilan +=1
-        kaybedilen +=0
-        print(f"{kazanilan} tur kazandın {kaybedilen} tur kaybettin.{bakiye} TL kaldı")
-        bakiye=4*d + bakiye
-
+        print(f"Computer rolled {a}-{b}-{c}, result: you won")
+        wins += 1
+        print(f"{wins} rounds won, {losses} rounds lost. {balance} TL remaining")
+        balance = 4 * bet + balance
 
     elif a == "1" and b == "1" and c == "1":
-        print(f"Bilgisayarın seçimi {a}-{b}-{c}dir sonuç: kazandın")
-        kazanilan +=1
-        kaybedilen +=0
-        print(f"{kazanilan} tur kazandın {kaybedilen} tur kaybettin.{bakiye} TL kaldı")
-        bakiye=4*d + bakiye
-
+        print(f"Computer rolled {a}-{b}-{c}, result: you won")
+        wins += 1
+        print(f"{wins} rounds won, {losses} rounds lost. {balance} TL remaining")
+        balance = 4 * bet + balance
 
     elif a == "9" and b == "9" and c == "9":
-        print(f"Bilgisayarın seçimi {a}-{b}-{c}dur sonuç: kazandın")
-        kazanilan +=1
-        kaybedilen +=0
-        print(f"{kazanilan} tur kazandın {kaybedilen} tur kaybettin.{bakiye} TL kaldı")
-        bakiye=4*d + bakiye
-
+        print(f"Computer rolled {a}-{b}-{c}, result: you won")
+        wins += 1
+        print(f"{wins} rounds won, {losses} rounds lost. {balance} TL remaining")
+        balance = 4 * bet + balance
 
     elif a == "8" and b == "8" and c == "8":
-        print(f"Bilgisayarın seçimi {a}-{b}-{c}dır sonuç: kazandın")
-        kazanilan +=1
-        kaybedilen +=0
-        print(f"{kazanilan} tur kazandın {kaybedilen} tur kaybettin.{bakiye} TL kaldı")
-        bakiye=4*d + bakiye
-
+        print(f"Computer rolled {a}-{b}-{c}, result: you won")
+        wins += 1
+        print(f"{wins} rounds won, {losses} rounds lost. {balance} TL remaining")
+        balance = 4 * bet + balance
 
     else:
-        print(f"Bilgisayarın seçimi {a}-{b}-{c} sonuç: kaybettin")
-        kazanilan +=0
-        kaybedilen +=1
-        print(f"{kazanilan} tur kazandın {kaybedilen} tur kaybettin.{bakiye} TL kaldı")
-        bakiye=bakiye - d
+        print(f"Computer rolled {a}-{b}-{c}, result: you lost")
+        losses += 1
+        print(f"{wins} rounds won, {losses} rounds lost. {balance} TL remaining")
+        balance = balance - bet
 
-    if bakiye ==0:
+    if balance == 0:
         break
+
